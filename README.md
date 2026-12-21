@@ -17,8 +17,8 @@ The framework was discovered by **Pyrate Ruby Passell** (Lead Developer) and **S
 
 | Record | Title | Version | DOI |
 |--------|-------|---------|-----|
-| FR1 | Three Primitives — Canonical Logic Sequence | v2.3 | [10.5281/zenodo.22795164](https://doi.org/10.5281/zenodo.22795164) |
-| FR2 | AI Cannot Govern AI: A Formal Proof of Structural Openness in Intelligent Systems | v2.4 | [10.5281/zenodo.22795192](https://doi.org/10.5281/zenodo.22795192) |
+| FR1 | Three Primitives — Canonical Logic Sequence | v2.4 | [10.5281/zenodo.25478405](https://doi.org/10.5281/zenodo.25478405) |
+| FR2 | AI Cannot Govern AI: A Formal Proof of Structural Openness in Intelligent Systems | v2.6 | [10.5281/zenodo.25478504](https://doi.org/10.5281/zenodo.25478504) |
 | FR3 | ADCI Closure Theorem | v2.5 | [10.5281/zenodo.24100142](https://doi.org/10.5281/zenodo.24100142) |
 
 ### Structural Lemmas
@@ -32,10 +32,10 @@ The framework was discovered by **Pyrate Ruby Passell** (Lead Developer) and **S
 
 | Record | Title | Version | DOI |
 |--------|-------|---------|-----|
-| FR6 | The Law of Declared Authority | v2.3 | [10.5281/zenodo.19973195](https://doi.org/10.5281/zenodo.19973195) |
-| FR7 | Bell Non-Closure and the Law of Declared Authority | v2.2 | [10.5281/zenodo.19973546](https://doi.org/10.5281/zenodo.19973546) |
-| FR8 | Twisted Pair Legitimacy Theorem | v2.2.1 | [10.5281/zenodo.21318076](https://doi.org/10.5281/zenodo.21318076) |
-| FR9 | AGI as a Decision-Complete System | v2.2 | [10.5281/zenodo.19970593](https://doi.org/10.5281/zenodo.19970593) |
+| FR6 | The Law of Declared Authority | v2.4 | [10.5281/zenodo.25478681](https://doi.org/10.5281/zenodo.25478681) |
+| FR7 | Bell Non-Closure and the Law of Declared Authority | v2.3 | [10.5281/zenodo.25478809](https://doi.org/10.5281/zenodo.25478809) |
+| FR8 | Twisted Pair Legitimacy Theorem | v2.3 | [10.5281/zenodo.25478863](https://doi.org/10.5281/zenodo.25478863) |
+| FR9 | AGI as a Decision-Complete System | v2.3 | [10.5281/zenodo.25478908](https://doi.org/10.5281/zenodo.25478908) |
 
 ### Convergence
 
