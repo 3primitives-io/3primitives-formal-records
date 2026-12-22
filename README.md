@@ -41,13 +41,13 @@ The framework was discovered by **Pyrate Ruby Passell** (Lead Developer) and **S
 
 | Record | Title | Version | DOI |
 |--------|-------|---------|-----|
-| FR10 | Primitive Stability Theorem | v2.2 | [10.5281/zenodo.23309120](https://doi.org/10.5281/zenodo.23309120) |
-| FR11 | The GBSH Correspondence | v2.8 | [10.5281/zenodo.24067333](https://doi.org/10.5281/zenodo.24067333) |
-| FR12 | The Forced Bijection | v1.7 | [10.5281/zenodo.22021360](https://doi.org/10.5281/zenodo.22021360) |
-| FR13 | The ILMM Coupling Theorem | v2.4 | [10.5281/zenodo.23183292](https://doi.org/10.5281/zenodo.23183292) |
+| FR10 | Primitive Stability Theorem | v2.3 | [10.5281/zenodo.25516303](https://doi.org/10.5281/zenodo.25516303) |
+| FR11 | The GBSH Correspondence | v2.9 | [10.5281/zenodo.25516361](https://doi.org/10.5281/zenodo.25516361) |
+| FR12 | The Forced Bijection | v1.8 | [10.5281/zenodo.25516531](https://doi.org/10.5281/zenodo.25516531) |
+| FR13 | The ILMM Coupling Theorem | v2.6 | [10.5281/zenodo.25516619](https://doi.org/10.5281/zenodo.25516619) |
 | FR14 | The Individuation Theorem: Life as the Boundary of the Subject | v5.8 | [10.5281/zenodo.23309196](https://doi.org/10.5281/zenodo.23309196) |
-| FR15 | The Boundary Theorem: On the Structural Necessity of Held Boundaries in Authority, Personhood and Life | v2.4 | [10.5281/zenodo.23309450](https://doi.org/10.5281/zenodo.23309450) |
-| FR16 | Classical, Quantum, Consciousness: On the Production of Causal Order and Spacetime by Held Boundaries | v3.6 | [10.5281/zenodo.24020906](https://doi.org/10.5281/zenodo.23488653) |
+| FR15 | The Boundary Theorem: On the Structural Necessity of Held Boundaries in Authority, Personhood and Life | v2.5 | [10.5281/zenodo.25516654](https://doi.org/10.5281/zenodo.25516654) |
+| FR16 | Classical, Quantum, Consciousness: On the Production of Causal Order and Spacetime by Held Boundaries | v3.7 | [10.5281/zenodo.25516685](https://doi.org/10.5281/zenodo.25516685) |
 | FR17 | Gravity, Carried: On the Production of Weak-Field Gravity by Held Boundaries | v2.3 | [10.5281/zenodo.24021035](https://doi.org/10.5281/zenodo.24021035) |
 | FR18 | Gravity, Held: On Gravity Acting on Itself Outside a Held Body | v2.6 | [10.5281/zenodo.24021049](https://doi.org/10.5281/zenodo.24021049) |
 
